@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96" role="img" aria-label="The Battlefield">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9694d"/><stop offset=".5" stop-color="#8e2a1e"/><stop offset="1" stop-color="#d9694d"/></linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5ecd6"/><stop offset="1" stop-color="#d6c49a"/></linearGradient>
+  </defs>
+  <rect x="0" y="8" width="1000" height="80" rx="14" fill="#0b0b0d"/>
+  <rect x="6" y="14" width="988" height="68" rx="10" fill="url(#f)"/>
+  <rect x="62" y="24" width="876" height="48" rx="10" fill="url(#p)" stroke="#3a2b14" stroke-width="2"/>
+  <text x="86" y="52" font-family="Georgia, serif" font-size="11" letter-spacing="3" fill="#6b5530">IN PLAY</text>
+  <text x="914" y="52" text-anchor="end" font-family="Georgia, serif" font-size="11" letter-spacing="3" fill="#6b5530">III</text>
+  <text x="500" y="57" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', serif" font-size="26" font-weight="bold" fill="#1a1410">The Battlefield</text>
+  <g>
+    <circle cx="36" cy="50" r="18" fill="#000" opacity=".5"/><circle cx="34" cy="48" r="18" fill="#e8a183"/>
+    <g transform="translate(34 48) scale(1.1)"><path d="M1,-10 C3,-5 8,-3 7,3 C6,8 2,10 0,10 C-5,10 -8,6 -7,1 C-6,-3 -3,-3 -3,-7 C-1,-5 0,-3 0,-1 C2,-3 2,-7 1,-10 Z" fill="#150f0b"/></g>
+    <circle cx="968" cy="50" r="18" fill="#000" opacity=".5"/><circle cx="966" cy="48" r="18" fill="#e8a183"/>
+    <g transform="translate(966 48) scale(1.1)"><path d="M1,-10 C3,-5 8,-3 7,3 C6,8 2,10 0,10 C-5,10 -8,6 -7,1 C-6,-3 -3,-3 -3,-7 C-1,-5 0,-3 0,-1 C2,-3 2,-7 1,-10 Z" fill="#150f0b"/></g>
+  </g>
+</svg>
