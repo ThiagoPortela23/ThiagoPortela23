@@ -29,7 +29,7 @@ I love learning — every new technology is a fresh card drawn that changes how 
 - 🏛️ **Currently in play:** software development at Jaboatão dos Guararapes City Hall
 - 📚 **Static ability:** always learning something new
 - ☕ **Mana source:** coffee
-- 🧙 **Ask me about:** code, learning and, of course, Magic
+- 🧙 **Ask me about:** code, learning, jobs and, of course, Magic
 
 <br clear="right" />
 
